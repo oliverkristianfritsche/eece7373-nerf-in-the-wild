@@ -1,0 +1,7 @@
+[submodule "external/nerf_pl"]
+	path = external/nerf_pl
+	url = https://github.com/kwea123/nerf_pl
+	branch = nerfw
+[submodule "external/nerf2mesh"]
+	path = external/nerf2mesh
+	url = https://github.com/ashawkey/nerf2mesh
