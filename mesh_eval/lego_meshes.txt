@@ -1,0 +1,25 @@
+# Meshes evaluated against the lego ground truth by mesh_eval/eval_cd.sbatch.
+# One entry per line: path relative to the project root, optionally ":scale".
+# A mesh's vertices are divided by its scale before evaluation; nerf2mesh trains lego in a
+# frame scaled by 0.8, the NeRF-W repo works in dataset world coordinates (scale 1).
+# Entries whose file does not exist are skipped.
+
+# nerf2mesh
+nerf2mesh_pretrained/lego/mesh_0.obj:0.8
+nerf2mesh_runs/lego_800/mesh_stage0/mesh_0.ply:0.8
+nerf2mesh_runs/lego_800/mesh_stage1/mesh_0.obj:0.8
+nerf2mesh_runs/lego_200/mesh_stage0/mesh_0.ply:0.8
+nerf2mesh_runs/lego_200/mesh_stage1/mesh_0.obj:0.8
+
+# NeRF-W repo, our training runs (200x200 images)
+meshes/trained_nerf_orig_N512_s10_largest.ply
+meshes/trained_nerf_orig_N512_s20_largest.ply
+meshes/trained_nerfw_all_N512_s10_largest.ply
+meshes/trained_nerfw_all_N512_s20_largest.ply
+
+# NeRF-W repo, checkpoints released by its author (200x200 images)
+meshes/pretrained_nerfw_all_N512_s10_largest.ply
+meshes/pretrained_nerfw_all_N512_s20_largest.ply
+meshes/pretrained_nerfw_all_N512_s20_raw.ply
+meshes/pretrained_nerfu_occ_N512_s20_largest.ply
+meshes/pretrained_nerfa_color_N512_s20_largest.ply
