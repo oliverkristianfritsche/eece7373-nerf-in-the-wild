@@ -1,13 +1,21 @@
 mode=author N=250000 cameras=200 res=800x800 focal=1111.11
 GT gt/lego_gt.ply: V=1090045 F=2035374 points=250000 mean hits/camera=66529 short cameras=0
-mesh                                                   pred->gt   gt->pred         CD  CD x1e3    points
-mesh_0.obj (/ 0.8)                                     0.005423   0.006181   0.005802     5.80    250000
-trained_nerf_orig_N512_s10_largest.ply                 0.012771   0.013612   0.013192    13.19    250000
-trained_nerf_orig_N512_s20_largest.ply                 0.009450   0.010399   0.009924     9.92    250000
-trained_nerfw_all_N512_s10_largest.ply                 0.013568   0.014212   0.013890    13.89    250000
-trained_nerfw_all_N512_s20_largest.ply                 0.011123   0.011501   0.011312    11.31    250000
-pretrained_nerfw_all_N512_s10_largest.ply              0.014099   0.014936   0.014518    14.52    250000
-pretrained_nerfw_all_N512_s20_largest.ply              0.011584   0.011942   0.011763    11.76    250000
-pretrained_nerfw_all_N512_s20_raw.ply                  0.016281   0.011804   0.014043    14.04    250000
-pretrained_nerfu_occ_N512_s20_largest.ply              0.010430   0.011513   0.010971    10.97    250000
-pretrained_nerfa_color_N512_s20_largest.ply            0.010082   0.010752   0.010417    10.42    250000
+mesh                                                         pred->gt   gt->pred         CD  CD x1e3    points
+nerf2mesh_pretrained/lego/mesh_0.obj (/ 0.8)                 0.005423   0.006181   0.005802     5.80    250000
+nerf2mesh_runs/lego_800/mesh_stage0/mesh_0.ply (/ 0.8)       0.006393   0.007153   0.006773     6.77    250000
+nerf2mesh_runs/lego_800/mesh_stage1/mesh_0.obj (/ 0.8)       0.005146   0.005684   0.005415     5.42    250000
+nerf2mesh_runs/lego_200/mesh_stage0/mesh_0.ply (/ 0.8)       0.011926   0.013622   0.012774    12.77    250000
+nerf2mesh_runs/lego_200/mesh_stage1/mesh_0.obj (/ 0.8)       0.011299   0.013250   0.012275    12.27    250000
+trained_nerf_orig_N512_s10_largest.ply                       0.012771   0.013612   0.013192    13.19    250000
+trained_nerf_orig_N512_s20_largest.ply                       0.009450   0.010399   0.009924     9.92    250000
+trained_nerfw_all_N512_s10_largest.ply                       0.013568   0.014212   0.013890    13.89    250000
+trained_nerfw_all_N512_s20_largest.ply                       0.011123   0.011501   0.011312    11.31    250000
+trained_nerfw_all_N512_s20_raw.ply                           0.011123   0.011471   0.011297    11.30    250000
+trained_nerf_all_N512_s10_largest.ply                        0.022241   0.018711   0.020476    20.48    250000
+trained_nerf_all_N512_s20_largest.ply                        0.014449   0.014875   0.014662    14.66    250000
+trained_nerf_all_N512_s20_raw.ply                            0.015839   0.014693   0.015266    15.27    250000
+pretrained_nerfw_all_N512_s10_largest.ply                    0.014099   0.014936   0.014518    14.52    250000
+pretrained_nerfw_all_N512_s20_largest.ply                    0.011584   0.011942   0.011763    11.76    250000
+pretrained_nerfw_all_N512_s20_raw.ply                        0.016281   0.011804   0.014043    14.04    250000
+pretrained_nerfu_occ_N512_s20_largest.ply                    0.010430   0.011513   0.010971    10.97    250000
+pretrained_nerfa_color_N512_s20_largest.ply                  0.010082   0.010752   0.010417    10.42    250000

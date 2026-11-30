@@ -1,0 +1,4 @@
+lego_800 stage0 test_split=200 images 800x800 train_end: PSNR = 34.375184 LPIPS (vgg) = 0.031686 
+lego_800 stage0 test_split=200 images 800x800 test_mode: PSNR = 33.991788 LPIPS (vgg) = 0.031529 
+lego_800 stage1 test_split=200 images 800x800 train_end: PSNR = 33.085993 LPIPS (vgg) = 0.038133 
+lego_800 stage1 test_split=200 images 800x800 test_mode: PSNR = 33.085993 LPIPS (vgg) = 0.038133 

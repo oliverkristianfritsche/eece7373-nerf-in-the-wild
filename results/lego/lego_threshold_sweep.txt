@@ -1,0 +1,27 @@
+mode=author N=250000 cameras=200 res=800x800 focal=1111.11
+GT gt/lego_gt.ply: V=1090045 F=2035374 points=250000 mean hits/camera=66529 short cameras=0
+mesh                                                         pred->gt   gt->pred         CD  CD x1e3    points
+sweep/nerf_orig_N512_s5_largest.ply                          0.016018   0.016878   0.016448    16.45    250000
+sweep/nerf_orig_N512_s10_largest.ply                         0.012774   0.013609   0.013192    13.19    250000
+sweep/nerf_orig_N512_s15_largest.ply                         0.010701   0.011658   0.011180    11.18    250000
+sweep/nerf_orig_N512_s20_largest.ply                         0.009448   0.010398   0.009923     9.92    250000
+sweep/nerf_orig_N512_s30_largest.ply                         0.008222   0.008908   0.008565     8.57    250000
+sweep/nerf_orig_N512_s40_largest.ply                         0.007626   0.008291   0.007959     7.96    250000
+sweep/nerf_orig_N512_s60_largest.ply                         0.007263   0.008392   0.007828     7.83    250000
+sweep/nerf_orig_N512_s80_largest.ply                         0.007439   0.009249   0.008344     8.34    250000
+sweep/nerf_all_N512_s5_largest.ply                           0.029247   0.023168   0.026208    26.21    250000
+sweep/nerf_all_N512_s10_largest.ply                          0.022238   0.018706   0.020472    20.47    250000
+sweep/nerf_all_N512_s15_largest.ply                          0.018033   0.016270   0.017152    17.15    250000
+sweep/nerf_all_N512_s20_largest.ply                          0.014450   0.014874   0.014662    14.66    250000
+sweep/nerf_all_N512_s30_largest.ply                          0.013311   0.013369   0.013340    13.34    250000
+sweep/nerf_all_N512_s40_largest.ply                          0.013129   0.014191   0.013660    13.66    250000
+sweep/nerf_all_N512_s60_largest.ply                          0.014742   0.020962   0.017852    17.85    250000
+sweep/nerf_all_N512_s80_largest.ply                          0.018719   0.046965   0.032842    32.84    250000
+sweep/nerfw_all_N512_s5_largest.ply                          0.016440   0.017389   0.016914    16.91    250000
+sweep/nerfw_all_N512_s10_largest.ply                         0.013567   0.014212   0.013890    13.89    250000
+sweep/nerfw_all_N512_s15_largest.ply                         0.012000   0.012493   0.012247    12.25    250000
+sweep/nerfw_all_N512_s20_largest.ply                         0.011124   0.011499   0.011312    11.31    250000
+sweep/nerfw_all_N512_s30_largest.ply                         0.010220   0.010966   0.010593    10.59    250000
+sweep/nerfw_all_N512_s40_largest.ply                         0.009983   0.011996   0.010990    10.99    250000
+sweep/nerfw_all_N512_s60_largest.ply                         0.007342   0.325091   0.166217   166.22    250000
+sweep/nerfw_all_N512_s80_largest.ply                         0.007354   0.369225   0.188290   188.29    250000
