@@ -1,0 +1,20 @@
+nerf2mesh at commit ec7f930 ("blender dataset support mask") looks for a mask image next to every
+training image of a NeRF-synthetic style dataset by replacing "images" with "mask" in the image
+path. When the path does not contain "images" (data/nerf_synthetic/lego/train/r_0.png), the
+replaced path is the image itself, so the image is loaded a second time as its own mask and gets
+a fifth channel; training then stops at the first step with
+  RuntimeError: The size of tensor a (3) must match the size of tensor b (5) at non-singleton dimension 1
+This patch only skips the mask when the mask path equals the image path, which restores the
+behaviour of the previous commit for datasets without masks. Nothing else is changed.
+
+--- a/nerf/provider.py
++++ b/nerf/provider.py
+@@ -220,7 +220,7 @@
+                 
+                 # if mask is available, load as the alpha channel
+                 m_path = f_path.replace('images', 'mask')
+-                if os.path.exists(m_path):
++                if m_path != f_path and os.path.exists(m_path):
+                     mask = cv2.imread(m_path, cv2.IMREAD_UNCHANGED) # [H, W]
+                     if len(mask.shape) == 2: 
+                         mask = mask[..., None]
