@@ -93,7 +93,7 @@ def main():
           f'mean hits/camera={hits:.0f} short cameras={short}', flush=True)
     gt_tree = cKDTree(gt_pts)
 
-    print(f'{"mesh":52s} {"pred->gt":>10s} {"gt->pred":>10s} {"CD":>10s} {"CD x1e3":>8s} {"points":>9s}')
+    print(f'{"mesh":58s} {"pred->gt":>10s} {"gt->pred":>10s} {"CD":>10s} {"CD x1e3":>8s} {"points":>9s}')
     for entry in a.pred:
         path, _, sc = entry.partition(':')
         sc = float(sc) if sc else 1.0
@@ -105,8 +105,10 @@ def main():
         d_pg = gt_tree.query(pts, workers=-1)[0].mean()
         d_gp = cKDTree(pts).query(gt_pts, workers=-1)[0].mean()
         cd = (d_pg + d_gp) / 2
-        name = path.split('/')[-1] + (f' (/ {sc:g})' if sc != 1 else '')
-        print(f'{name:52s} {d_pg:10.6f} {d_gp:10.6f} {cd:10.6f} {cd * 1e3:8.2f} {len(pts):9d}'
+        # label by path: several meshes share the file name mesh_0.*
+        name = path[len('meshes/'):] if path.startswith('meshes/') else path
+        name += f' (/ {sc:g})' if sc != 1 else ''
+        print(f'{name:58s} {d_pg:10.6f} {d_gp:10.6f} {cd:10.6f} {cd * 1e3:8.2f} {len(pts):9d}'
               + (f'  [{short} cameras short]' if short else ''), flush=True)
 
 
