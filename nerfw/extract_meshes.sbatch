@@ -31,6 +31,15 @@ ex () {  # name, checkpoint, flags
 # our own training runs (nerfw/submit_lego_runs.sh)
 ex trained_nerf_orig      "runs/ckpts/nerf_orig/epoch=19.ckpt"   ""
 ex trained_nerfw_all      "runs/ckpts/nerfw_all/epoch=19.ckpt"   "--encode_a --encode_t"
+ex trained_nerf_all       "runs/ckpts/nerf_all/epoch=19.ckpt"    ""
+ex trained_nerfa_all      "runs/ckpts/nerfa_all/epoch=19.ckpt"   "--encode_a"
+ex trained_nerfu_all      "runs/ckpts/nerfu_all/epoch=19.ckpt"   "--encode_t"
+# repetitions with other random initialisations (SEEDS in nerfw/submit_lego_runs.sh)
+for s in 2 3; do
+  ex trained_nerf_orig_s$s  "runs/ckpts/nerf_orig_s$s/epoch=19.ckpt"  ""
+  ex trained_nerf_all_s$s   "runs/ckpts/nerf_all_s$s/epoch=19.ckpt"   ""
+  ex trained_nerfw_all_s$s  "runs/ckpts/nerfw_all_s$s/epoch=19.ckpt"  "--encode_a --encode_t"
+done
 # checkpoints released by the repo author
 ex pretrained_nerfw_all   "pretrained/nerfw_all/epoch.19.ckpt"   "--encode_a --encode_t"
 ex pretrained_nerfu_occ   "pretrained/nerfu_occ/epoch.19.ckpt"   "--encode_t"

@@ -16,6 +16,25 @@ meshes/trained_nerf_orig_N512_s10_largest.ply
 meshes/trained_nerf_orig_N512_s20_largest.ply
 meshes/trained_nerfw_all_N512_s10_largest.ply
 meshes/trained_nerfw_all_N512_s20_largest.ply
+meshes/trained_nerfw_all_N512_s20_raw.ply
+
+# control: plain NeRF trained on the same perturbed images as NeRF-W above.
+# "raw" keeps every connected component, so floaters count against the mesh.
+meshes/trained_nerf_all_N512_s10_largest.ply
+meshes/trained_nerf_all_N512_s20_largest.ply
+meshes/trained_nerf_all_N512_s20_raw.ply
+
+# ablation: NeRF-A and NeRF-U trained by us on the same perturbed images
+meshes/trained_nerfa_all_N512_s20_largest.ply
+meshes/trained_nerfu_all_N512_s20_largest.ply
+
+# repetitions with other random initialisations
+meshes/trained_nerf_orig_s2_N512_s20_largest.ply
+meshes/trained_nerf_orig_s3_N512_s20_largest.ply
+meshes/trained_nerf_all_s2_N512_s20_largest.ply
+meshes/trained_nerf_all_s3_N512_s20_largest.ply
+meshes/trained_nerfw_all_s2_N512_s20_largest.ply
+meshes/trained_nerfw_all_s3_N512_s20_largest.ply
 
 # NeRF-W repo, checkpoints released by its author (200x200 images)
 meshes/pretrained_nerfw_all_N512_s10_largest.ply
