@@ -26,7 +26,11 @@ meshes/trained_nerf_all_N512_s20_raw.ply
 
 # ablation: NeRF-A and NeRF-U trained by us on the same perturbed images
 meshes/trained_nerfa_all_N512_s20_largest.ply
+meshes/trained_nerfa_all_N512_s20_raw.ply
 meshes/trained_nerfu_all_N512_s20_largest.ply
+meshes/trained_nerfu_all_N512_s20_raw.ply
+meshes/trained_nerfu_all_N512_s10_largest.ply
+meshes/trained_nerf_all_s2_N512_s20_raw.ply
 
 # repetitions with other random initialisations
 meshes/trained_nerf_orig_s2_N512_s20_largest.ply

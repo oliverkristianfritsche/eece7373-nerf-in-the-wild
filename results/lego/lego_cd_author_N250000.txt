@@ -14,6 +14,11 @@ trained_nerfw_all_N512_s20_raw.ply                           0.011123   0.011471
 trained_nerf_all_N512_s10_largest.ply                        0.022241   0.018711   0.020476    20.48    250000
 trained_nerf_all_N512_s20_largest.ply                        0.014449   0.014875   0.014662    14.66    250000
 trained_nerf_all_N512_s20_raw.ply                            0.015839   0.014693   0.015266    15.27    250000
+trained_nerfa_all_N512_s20_largest.ply                       0.015897   0.015284   0.015591    15.59    250000
+trained_nerfu_all_N512_s20_largest.ply                       0.009339   0.224508   0.116924   116.92    250000
+trained_nerf_orig_s2_N512_s20_largest.ply                    0.009600   0.010278   0.009939     9.94    250000
+trained_nerf_all_s2_N512_s20_largest.ply                     0.035715   0.014480   0.025098    25.10    250000
+trained_nerfw_all_s2_N512_s20_largest.ply                    0.011354   0.011815   0.011584    11.58    250000
 pretrained_nerfw_all_N512_s10_largest.ply                    0.014099   0.014936   0.014518    14.52    250000
 pretrained_nerfw_all_N512_s20_largest.ply                    0.011584   0.011942   0.011763    11.76    250000
 pretrained_nerfw_all_N512_s20_raw.ply                        0.016281   0.011804   0.014043    14.04    250000

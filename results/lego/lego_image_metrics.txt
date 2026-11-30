@@ -6,3 +6,4 @@ nerfu_all 200 25.21 0.9261
 nerfw_all 200 24.97 0.9254
 nerf_orig_s2 200 30.98 0.9680
 nerf_all_s2 200 18.85 0.8465
+nerfw_all_s2 200 25.74 0.9304

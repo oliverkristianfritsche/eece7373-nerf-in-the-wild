@@ -1,0 +1,7 @@
+mode=author N=250000 cameras=200 res=800x800 focal=1111.11
+GT gt/lego_gt.ply: V=1090045 F=2035374 points=250000 mean hits/camera=66529 short cameras=0
+mesh                                                         pred->gt   gt->pred         CD  CD x1e3    points
+trained_nerfa_all_N512_s20_raw.ply                           0.025433   0.015129   0.020281    20.28    250000
+trained_nerfu_all_N512_s20_raw.ply                           0.010043   0.019344   0.014693    14.69    250000
+trained_nerfu_all_N512_s10_largest.ply                       0.012787   0.014830   0.013809    13.81    250000
+trained_nerf_all_s2_N512_s20_raw.ply                         0.036192   0.014293   0.025243    25.24    250000

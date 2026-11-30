@@ -30,6 +30,7 @@ for line in open(src):
 YMAX = 36.0    # values above this are drawn at the top edge and labelled with their number:
                # there the largest connected component is only a fragment of the model
 fig, ax = plt.subplots(figsize=(7.2, 4.4), dpi=200)
+n_offscale = defaultdict(int)   # off-scale labels already placed at each threshold, to stack them
 for name, pts in data.items():
     pts.sort()
     label, color, marker = LABELS.get(name, (name, None, 'o'))
@@ -37,15 +38,20 @@ for name, pts in data.items():
                     label=label, lw=1.8, ms=5)
     for t, c in pts:
         if c > YMAX:
-            ax.annotate(f'{c:.0f}', (t, YMAX), textcoords='offset points', xytext=(0, -14),
-                        ha='center', fontsize=8, color=line.get_color())
+            ax.annotate(f'{c:.0f}', (t, YMAX), textcoords='offset points',
+                        xytext=(0, -14 - 11 * n_offscale[t]),
+                        ha='center', fontsize=8, color=line.get_color(), zorder=5,
+                        bbox=dict(boxstyle='round,pad=0.1', fc='white', ec='none', alpha=0.85))
+            n_offscale[t] += 1
     print(name, ' '.join(f'{t:g}:{c:.2f}' for t, c in pts))
 ax.set_ylim(0, YMAX * 1.03)
 ax.set_xlabel('Marching-cubes density threshold')
 ax.set_ylabel(r'Chamfer distance to ground truth ($\times 10^{-3}$)')
 ax.set_title('Lego: mesh error against the density threshold (lower is better)', fontsize=10.5)
 ax.grid(alpha=0.3)
-ax.legend(frameon=False, fontsize=9)
+# legend below the axes, where it cannot cover a line
+ax.legend(frameon=False, fontsize=8.5, loc='upper center', bbox_to_anchor=(0.5, -0.14),
+          ncol=3 if len(data) > 3 else len(data))
 fig.tight_layout()
-fig.savefig(out)
+fig.savefig(out, bbox_inches='tight')
 print('wrote', out)
