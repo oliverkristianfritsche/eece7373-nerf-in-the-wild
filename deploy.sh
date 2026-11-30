@@ -42,8 +42,9 @@ tar -cf - --exclude=.git --exclude=./results --exclude=./slides --exclude=./.cla
       # code/ at run time. A file removed from the repository therefore lingers on the
       # cluster until it is deleted there by hand.
       tar -xf - -C \$R/code
-      # normalise line endings in case a file was edited on Windows (our own files only)
-      find \$R/code -path \$R/code/external -prune -o -type f \( -name '*.sh' -o -name '*.sbatch' -o -name '*.py' -o -name '*.txt' -o -name '*.md' -o -name '*.patch' \) -exec sed -i 's/\r\$//' {} +
+      # Normalise line endings. A Windows checkout can give CRLF, also inside the submodules,
+      # which breaks shell scripts on the cluster. Upstream files are LF, so this restores them.
+      find \$R/code -type f \( -name '*.sh' -o -name '*.sbatch' -o -name '*.py' -o -name '*.txt' -o -name '*.md' -o -name '*.patch' -o -name '*.cpp' -o -name '*.cu' -o -name '*.h' -o -name '*.json' \) -exec sed -i 's/\r\$//' {} +
       echo deployed to \$R/code:
       cat \$R/code/DEPLOYED_VERSIONS
       cd \$R/code && find . -path ./external -prune -o -type f -print | sort

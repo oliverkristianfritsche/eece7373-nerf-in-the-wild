@@ -7,3 +7,5 @@ __pycache__/
 *.obj
 *.zip
 DEPLOYED_VERSIONS
+# the slides are kept outside the repository
+slides/

@@ -16,6 +16,6 @@ cd "$ROOT"
 if [ ! -x "$PY_MESH" ]; then
   "$UV" venv --python 3.10 --seed "$ROOT/env_mesh"
 fi
-"$PY_MESH" -m pip install -q numpy==1.26.4 scipy==1.15.3 trimesh==5.2.2 open3d==0.19.0 matplotlib
+"$PY_MESH" -m pip install -q numpy==1.26.4 scipy==1.15.3 trimesh==5.2.2 open3d==0.19.0 matplotlib scikit-image==0.25.2
 "$PY_MESH" -c "import open3d, numpy, scipy, trimesh; print('open3d', open3d.__version__, 'numpy', numpy.__version__, 'scipy', scipy.__version__, 'trimesh', trimesh.__version__)"
 echo SETUP_DONE
