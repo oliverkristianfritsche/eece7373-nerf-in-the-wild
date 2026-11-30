@@ -1,0 +1,14 @@
+# NeRF-W on held-out photographs: appearance fitted on the left half, PSNR on the right half
+# checkpoint pretrained/nerfw_branden/scale2_epoch.29.ckpt, img_downscale 2, 300 Adam steps, static scene only
+image width height psnr_right_no_fit psnr_right_fitted psnr_left_fitted
+84113133_8624314215.jpg 506 336 15.60 23.48 26.78
+85001381_5684151343.jpg 509 338 9.44 25.20 25.13
+86628129_857813368.jpg 530 390 12.11 20.52 26.43
+87789955_4151176666.jpg 495 329 11.44 18.99 23.29
+88312545_2361506957.jpg 517 385 9.05 22.04 22.90
+88658044_5727130447.jpg 541 348 12.31 20.40 23.16
+88909760_6880126015.jpg 512 342 10.37 21.98 23.34
+90146413_6880121203.jpg 520 345 8.64 20.62 21.96
+92068036_76585881.jpg 524 388 14.71 20.12 21.31
+93193760_2911911756.jpg 524 388 9.06 23.49 23.92
+MEAN over 10 images: no fit 11.27, fitted 21.69
